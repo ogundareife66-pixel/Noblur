@@ -1,5 +1,5 @@
 {
   "appId": "com.noblur.app",
   "appName": "noblur",
-  "webDir": "."
+  "webDir": "www"
 }
