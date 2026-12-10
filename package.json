@@ -4,7 +4,7 @@
   "private": true,
   "description": "WhatsApp video quality enhancer",
   "scripts": {
-    "build": "echo Build preparation complete"
+    "build": "mkdir -p www && cp index.html style.css script.js www/"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
