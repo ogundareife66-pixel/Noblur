@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100D19">
+<title>noblur</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HOME SCREEN -->
+<main class="home-screen" id="homeScreen">
+
+  <div class="logo">
+    <div class="logo-icon">N</div>
+    <h1>noblur</h1>
+  </div>
+
+  <div class="hero">
+    <div class="video-icon">▶</div>
+    <h2>Make your videos<br>look clearer.</h2>
+    <p>Make your WhatsApp Status HD, No Blur.</p>
+  </div>
+
+  <button class="pick-button" id="pickVideo">
+    ＋ Pick Video
+  </button>
+
+  <input type="file" id="videoInput" accept="video/*" hidden>
+
+  <p class="quality">HD VIDEO • 30 FPS • WHATSAPP READY</p>
+
+  <footer>
+    <p>Made with noblur ♥</p>
+  </footer>
+
+</main>
+
+<!-- EDITOR SCREEN -->
+<section class="editor-screen" id="editorScreen" hidden>
+
+  <header class="editor-header">
+    <button id="backButton">←</button>
+    <h2>Video Editor</h2>
+  </header>
+
+  <div class="video-container">
+    <video id="videoPreview" controls playsinline></video>
+  </div>
+
+  <h3>Choose Background</h3>
+
+  <div class="background-options">
+    <button class="bg-button active" data-bg="blur">Blur</button>
+    <button class="bg-button" data-bg="black">Black</button>
+    <button class="bg-button" data-bg="white">White</button>
+  </div>
+
+  <h3>Write Your Caption</h3>
+
+  <textarea id="videoCaption"
+    placeholder="Write your WhatsApp caption here..."
+    maxlength="500"></textarea>
+
+  <button class="pick-button" id="continueButton">
+    Continue
+  </button>
+
+</section>
+
+<!-- EXPORT SCREEN -->
+<section class="export-screen" id="exportScreen" hidden>
+
+  <header class="editor-header">
+    <button id="exportBackButton">←</button>
+    <h2>HD Enhancement</h2>
+  </header>
+
+  <div class="export-icon">✦</div>
+
+  <h2>Make Your Video HD</h2>
+
+  <p class="export-description">
+    Prepare your video for clearer WhatsApp sharing.
+  </p>
+
+  <div class="export-details">
+    <div>
+      <span>Resolution</span>
+      <strong>720 × 1280</strong>
+    </div>
+
+    <div>
+      <span>Frame rate</span>
+      <strong>30 FPS</strong>
+    </div>
+
+    <div>
+      <span>Format</span>
+      <strong>MP4</strong>
+    </div>
+  </div>
+
+  <button class="pick-button" id="makeHDButton">
+    Make HD
+  </button>
+
+  <div class="progress-area">
+    <div class="progress-info">
+      <span id="processingStatus">Waiting to process</span>
+      <span id="progressPercent">0%</span>
+    </div>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </div>
+
+  <p class="processing-note" id="processingNote">
+    Video processing engine will be connected next.
+  </p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
